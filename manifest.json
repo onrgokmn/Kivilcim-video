@@ -1,8 +1,14 @@
 {
-  "video": "episodes/20261120-44770894143.mp4",
-  "title": "Işıkşehir'in Uçan Tren Sürprizi",
-  "date": "2026-11-20",
+  "video": "episodes/20261122-45038033341.mp4",
+  "title": "Işıkşehir'in Kayıp Zaman Kapsülü",
+  "date": "2026-11-22",
   "episodes": [
+    {
+      "video": "episodes/20261122-45038033341.mp4",
+      "title": "Işıkşehir'in Kayıp Zaman Kapsülü",
+      "date": "2026-11-22",
+      "run": "45038033341"
+    },
     {
       "video": "episodes/20261120-44770894143.mp4",
       "title": "Işıkşehir'in Uçan Tren Sürprizi",
