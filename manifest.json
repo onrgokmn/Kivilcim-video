@@ -1,8 +1,14 @@
 {
-  "video": "episodes/20261122-45038033341.mp4",
-  "title": "Işıkşehir'in Kayıp Zaman Kapsülü",
-  "date": "2026-11-22",
+  "video": "episodes/20261124-45464655838.mp4",
+  "title": "Kıvılcım Takımı: Renkli Bulutun Sırrı",
+  "date": "2026-11-24",
   "episodes": [
+    {
+      "video": "episodes/20261124-45464655838.mp4",
+      "title": "Kıvılcım Takımı: Renkli Bulutun Sırrı",
+      "date": "2026-11-24",
+      "run": "45464655838"
+    },
     {
       "video": "episodes/20261122-45038033341.mp4",
       "title": "Işıkşehir'in Kayıp Zaman Kapsülü",
