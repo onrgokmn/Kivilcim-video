@@ -1,8 +1,14 @@
 {
-  "video": "episodes/20261125-45670449479.mp4",
-  "title": "Işıkşehir'in Minik İsyanı",
-  "date": "2026-11-25",
+  "video": "episodes/20261126-45870328589.mp4",
+  "title": "Gökyüzü Sırrı",
+  "date": "2026-11-26",
   "episodes": [
+    {
+      "video": "episodes/20261126-45870328589.mp4",
+      "title": "Gökyüzü Sırrı",
+      "date": "2026-11-26",
+      "run": "45870328589"
+    },
     {
       "video": "episodes/20261125-45670449479.mp4",
       "title": "Işıkşehir'in Minik İsyanı",
