@@ -1,8 +1,14 @@
 {
-  "video": "episodes/20261126-45870328589.mp4",
-  "title": "Gökyüzü Sırrı",
-  "date": "2026-11-26",
+  "video": "episodes/20261128-46163964651.mp4",
+  "title": "Uçan Bulutun Sırrı",
+  "date": "2026-11-28",
   "episodes": [
+    {
+      "video": "episodes/20261128-46163964651.mp4",
+      "title": "Uçan Bulutun Sırrı",
+      "date": "2026-11-28",
+      "run": "46163964651"
+    },
     {
       "video": "episodes/20261126-45870328589.mp4",
       "title": "Gökyüzü Sırrı",
