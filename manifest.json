@@ -1,8 +1,14 @@
 {
-  "video": "episodes/20261130-46504564632.mp4",
-  "title": "Tersine Akan Gölge",
-  "date": "2026-11-30",
+  "video": "episodes/20261202-46810734498.mp4",
+  "title": "Kıvılcım Takımı: Piko'nun Şakası",
+  "date": "2026-12-02",
   "episodes": [
+    {
+      "video": "episodes/20261202-46810734498.mp4",
+      "title": "Kıvılcım Takımı: Piko'nun Şakası",
+      "date": "2026-12-02",
+      "run": "46810734498"
+    },
     {
       "video": "episodes/20261130-46504564632.mp4",
       "title": "Tersine Akan Gölge",
