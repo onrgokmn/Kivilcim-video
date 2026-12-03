@@ -1,8 +1,14 @@
 {
-  "video": "episodes/20261202-46810734498.mp4",
-  "title": "Kıvılcım Takımı: Piko'nun Şakası",
-  "date": "2026-12-02",
+  "video": "episodes/20261203-47072810039.mp4",
+  "title": "Uçan Parkın Sırrı",
+  "date": "2026-12-03",
   "episodes": [
+    {
+      "video": "episodes/20261203-47072810039.mp4",
+      "title": "Uçan Parkın Sırrı",
+      "date": "2026-12-03",
+      "run": "47072810039"
+    },
     {
       "video": "episodes/20261202-46810734498.mp4",
       "title": "Kıvılcım Takımı: Piko'nun Şakası",
