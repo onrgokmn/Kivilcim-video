@@ -1,8 +1,14 @@
 {
-  "video": "episodes/20261203-47072810039.mp4",
-  "title": "Uçan Parkın Sırrı",
-  "date": "2026-12-03",
+  "video": "episodes/20261205-47541834122.mp4",
+  "title": "Uçan Bulutun Sırrı",
+  "date": "2026-12-05",
   "episodes": [
+    {
+      "video": "episodes/20261205-47541834122.mp4",
+      "title": "Uçan Bulutun Sırrı",
+      "date": "2026-12-05",
+      "run": "47541834122"
+    },
     {
       "video": "episodes/20261203-47072810039.mp4",
       "title": "Uçan Parkın Sırrı",
