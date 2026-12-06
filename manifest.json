@@ -1,8 +1,14 @@
 {
-  "video": "episodes/20261205-47541834122.mp4",
-  "title": "Uçan Bulutun Sırrı",
-  "date": "2026-12-05",
+  "video": "episodes/20261206-47672844185.mp4",
+  "title": "Kayıp Zaman Kapsülü",
+  "date": "2026-12-06",
   "episodes": [
+    {
+      "video": "episodes/20261206-47672844185.mp4",
+      "title": "Kayıp Zaman Kapsülü",
+      "date": "2026-12-06",
+      "run": "47672844185"
+    },
     {
       "video": "episodes/20261205-47541834122.mp4",
       "title": "Uçan Bulutun Sırrı",
