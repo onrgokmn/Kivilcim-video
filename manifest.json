@@ -1,8 +1,14 @@
 {
-  "video": "episodes/20261206-47672844185.mp4",
-  "title": "Kayıp Zaman Kapsülü",
-  "date": "2026-12-06",
+  "video": "episodes/20261207-47915616528.mp4",
+  "title": "Tersine Akan Gölge",
+  "date": "2026-12-07",
   "episodes": [
+    {
+      "video": "episodes/20261207-47915616528.mp4",
+      "title": "Tersine Akan Gölge",
+      "date": "2026-12-07",
+      "run": "47915616528"
+    },
     {
       "video": "episodes/20261206-47672844185.mp4",
       "title": "Kayıp Zaman Kapsülü",
