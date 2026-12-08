@@ -1,8 +1,14 @@
 {
-  "video": "episodes/20261207-47915616528.mp4",
-  "title": "Tersine Akan Gölge",
-  "date": "2026-12-07",
+  "video": "episodes/20261208-48143608137.mp4",
+  "title": "Işıkşehir'in Renkli Sırrı",
+  "date": "2026-12-08",
   "episodes": [
+    {
+      "video": "episodes/20261208-48143608137.mp4",
+      "title": "Işıkşehir'in Renkli Sırrı",
+      "date": "2026-12-08",
+      "run": "48143608137"
+    },
     {
       "video": "episodes/20261207-47915616528.mp4",
       "title": "Tersine Akan Gölge",
