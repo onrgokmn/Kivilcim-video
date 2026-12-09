@@ -1,8 +1,14 @@
 {
-  "video": "episodes/20261208-48143608137.mp4",
-  "title": "Işıkşehir'in Renkli Sırrı",
-  "date": "2026-12-08",
+  "video": "episodes/20261209-48420806115.mp4",
+  "title": "Minik Robotların Şaşkınlığı",
+  "date": "2026-12-09",
   "episodes": [
+    {
+      "video": "episodes/20261209-48420806115.mp4",
+      "title": "Minik Robotların Şaşkınlığı",
+      "date": "2026-12-09",
+      "run": "48420806115"
+    },
     {
       "video": "episodes/20261208-48143608137.mp4",
       "title": "Işıkşehir'in Renkli Sırrı",
@@ -176,12 +182,6 @@
       "title": "Konuşan Bulutun Sırrı",
       "date": "2026-10-31",
       "run": "41206637172"
-    },
-    {
-      "video": "episodes/20261030-41036991788.mp4",
-      "title": "Uçan Trenin Sırrı",
-      "date": "2026-10-30",
-      "run": "41036991788"
     }
   ]
 }
