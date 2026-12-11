@@ -1,8 +1,14 @@
 {
-  "video": "episodes/20261209-48420806115.mp4",
-  "title": "Minik Robotların Şaşkınlığı",
-  "date": "2026-12-09",
+  "video": "episodes/20261211-48679919988.mp4",
+  "title": "Uçan Trenin Sırrı",
+  "date": "2026-12-11",
   "episodes": [
+    {
+      "video": "episodes/20261211-48679919988.mp4",
+      "title": "Uçan Trenin Sırrı",
+      "date": "2026-12-11",
+      "run": "48679919988"
+    },
     {
       "video": "episodes/20261209-48420806115.mp4",
       "title": "Minik Robotların Şaşkınlığı",
@@ -176,12 +182,6 @@
       "title": "Kayıp Zamanın Sırrı",
       "date": "2026-11-01",
       "run": "41315544241"
-    },
-    {
-      "video": "episodes/20261031-41206637172.mp4",
-      "title": "Konuşan Bulutun Sırrı",
-      "date": "2026-10-31",
-      "run": "41206637172"
     }
   ]
 }
