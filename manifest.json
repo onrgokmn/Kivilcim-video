@@ -1,8 +1,14 @@
 {
-  "video": "episodes/20261212-48906631903.mp4",
+  "video": "episodes/20261212-49038421656.mp4",
   "title": "Konuşan Bulutun Sırrı",
   "date": "2026-12-12",
   "episodes": [
+    {
+      "video": "episodes/20261212-49038421656.mp4",
+      "title": "Konuşan Bulutun Sırrı",
+      "date": "2026-12-12",
+      "run": "49038421656"
+    },
     {
       "video": "episodes/20261212-48906631903.mp4",
       "title": "Konuşan Bulutun Sırrı",
@@ -176,12 +182,6 @@
       "title": "Kıvılcım Takımı: Uçan Kütüphane",
       "date": "2026-11-03",
       "run": "41661645705"
-    },
-    {
-      "video": "episodes/20261102-41488137400.mp4",
-      "title": "Tersine Akan Gölge",
-      "date": "2026-11-02",
-      "run": "41488137400"
     }
   ]
 }
