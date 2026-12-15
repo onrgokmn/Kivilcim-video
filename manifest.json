@@ -1,8 +1,14 @@
 {
-  "video": "episodes/20261212-49038421656.mp4",
-  "title": "Konuşan Bulutun Sırrı",
-  "date": "2026-12-12",
+  "video": "episodes/20261215-49457193044.mp4",
+  "title": "Kıvılcım Takımı: Renkli Parkın Sırrı",
+  "date": "2026-12-15",
   "episodes": [
+    {
+      "video": "episodes/20261215-49457193044.mp4",
+      "title": "Kıvılcım Takımı: Renkli Parkın Sırrı",
+      "date": "2026-12-15",
+      "run": "49457193044"
+    },
     {
       "video": "episodes/20261212-49038421656.mp4",
       "title": "Konuşan Bulutun Sırrı",
@@ -176,12 +182,6 @@
       "title": "Minik Robotların Şenliği",
       "date": "2026-11-04",
       "run": "41858057410"
-    },
-    {
-      "video": "episodes/20261103-41661645705.mp4",
-      "title": "Kıvılcım Takımı: Uçan Kütüphane",
-      "date": "2026-11-03",
-      "run": "41661645705"
     }
   ]
 }
