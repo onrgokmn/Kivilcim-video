@@ -1,8 +1,14 @@
 {
-  "video": "episodes/20261219-50492009497.mp4",
-  "title": "Uçan Parkın Sırrı",
-  "date": "2026-12-19",
+  "video": "episodes/20261220-50631029821.mp4",
+  "title": "Kayıp Zaman Kapsülü",
+  "date": "2026-12-20",
   "episodes": [
+    {
+      "video": "episodes/20261220-50631029821.mp4",
+      "title": "Kayıp Zaman Kapsülü",
+      "date": "2026-12-20",
+      "run": "50631029821"
+    },
     {
       "video": "episodes/20261219-50492009497.mp4",
       "title": "Uçan Parkın Sırrı",
@@ -176,12 +182,6 @@
       "title": "Işıkşehir'in Ters Sokağı",
       "date": "2026-11-09",
       "run": "42665997599"
-    },
-    {
-      "video": "episodes/20261108-42489293162.mp4",
-      "title": "Kayıp Zaman Kapsülü",
-      "date": "2026-11-08",
-      "run": "42489293162"
     }
   ]
 }
