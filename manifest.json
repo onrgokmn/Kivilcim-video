@@ -1,8 +1,14 @@
 {
-  "video": "episodes/20261220-50631029821.mp4",
-  "title": "Kayıp Zaman Kapsülü",
-  "date": "2026-12-20",
+  "video": "episodes/20261222-51089803994.mp4",
+  "title": "Kıvılcım Takımı: Renk Avcıları",
+  "date": "2026-12-22",
   "episodes": [
+    {
+      "video": "episodes/20261222-51089803994.mp4",
+      "title": "Kıvılcım Takımı: Renk Avcıları",
+      "date": "2026-12-22",
+      "run": "51089803994"
+    },
     {
       "video": "episodes/20261220-50631029821.mp4",
       "title": "Kayıp Zaman Kapsülü",
@@ -176,12 +182,6 @@
       "title": "Kıvılcım Takımı: Renk Avcıları",
       "date": "2026-11-10",
       "run": "42846284504"
-    },
-    {
-      "video": "episodes/20261109-42665997599.mp4",
-      "title": "Işıkşehir'in Ters Sokağı",
-      "date": "2026-11-09",
-      "run": "42665997599"
     }
   ]
 }
