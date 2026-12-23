@@ -1,8 +1,14 @@
 {
-  "video": "episodes/20261222-51089803994.mp4",
-  "title": "Kıvılcım Takımı: Renk Avcıları",
-  "date": "2026-12-22",
+  "video": "episodes/20261223-51361940976.mp4",
+  "title": "Işıkşehir'in Minik İsyanı",
+  "date": "2026-12-23",
   "episodes": [
+    {
+      "video": "episodes/20261223-51361940976.mp4",
+      "title": "Işıkşehir'in Minik İsyanı",
+      "date": "2026-12-23",
+      "run": "51361940976"
+    },
     {
       "video": "episodes/20261222-51089803994.mp4",
       "title": "Kıvılcım Takımı: Renk Avcıları",
@@ -176,12 +182,6 @@
       "title": "Gökyüzü Sürprizi",
       "date": "2026-11-12",
       "run": "43253767368"
-    },
-    {
-      "video": "episodes/20261110-42846284504.mp4",
-      "title": "Kıvılcım Takımı: Renk Avcıları",
-      "date": "2026-11-10",
-      "run": "42846284504"
     }
   ]
 }
