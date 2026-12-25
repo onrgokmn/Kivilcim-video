@@ -1,8 +1,14 @@
 {
-  "video": "episodes/20261223-51361940976.mp4",
-  "title": "Işıkşehir'in Minik İsyanı",
-  "date": "2026-12-23",
+  "video": "episodes/20261225-51802323626.mp4",
+  "title": "Uçan Trenin Sırrı",
+  "date": "2026-12-25",
   "episodes": [
+    {
+      "video": "episodes/20261225-51802323626.mp4",
+      "title": "Uçan Trenin Sırrı",
+      "date": "2026-12-25",
+      "run": "51802323626"
+    },
     {
       "video": "episodes/20261223-51361940976.mp4",
       "title": "Işıkşehir'in Minik İsyanı",
@@ -176,12 +182,6 @@
       "title": "Kayan Yıldızın Sırrı",
       "date": "2026-11-14",
       "run": "43603590323"
-    },
-    {
-      "video": "episodes/20261112-43253767368.mp4",
-      "title": "Gökyüzü Sürprizi",
-      "date": "2026-11-12",
-      "run": "43253767368"
     }
   ]
 }
