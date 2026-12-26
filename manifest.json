@@ -1,8 +1,14 @@
 {
-  "video": "episodes/20261225-51802323626.mp4",
-  "title": "Uçan Trenin Sırrı",
-  "date": "2026-12-25",
+  "video": "episodes/20261226-51959499542.mp4",
+  "title": "Uçan Bulutun Sırrı",
+  "date": "2026-12-26",
   "episodes": [
+    {
+      "video": "episodes/20261226-51959499542.mp4",
+      "title": "Uçan Bulutun Sırrı",
+      "date": "2026-12-26",
+      "run": "51959499542"
+    },
     {
       "video": "episodes/20261225-51802323626.mp4",
       "title": "Uçan Trenin Sırrı",
@@ -176,12 +182,6 @@
       "title": "Kıvılcım Takımı: Zaman Kapsülü",
       "date": "2026-11-15",
       "run": "43726343375"
-    },
-    {
-      "video": "episodes/20261114-43603590323.mp4",
-      "title": "Kayan Yıldızın Sırrı",
-      "date": "2026-11-14",
-      "run": "43603590323"
     }
   ]
 }
