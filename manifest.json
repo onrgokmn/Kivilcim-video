@@ -1,8 +1,14 @@
 {
-  "video": "episodes/20261227-52123907775.mp4",
-  "title": "Kayıp Zaman Kapsülü",
-  "date": "2026-12-27",
+  "video": "episodes/20261228-52352031154.mp4",
+  "title": "Tersine Akan Gölgeler",
+  "date": "2026-12-28",
   "episodes": [
+    {
+      "video": "episodes/20261228-52352031154.mp4",
+      "title": "Tersine Akan Gölgeler",
+      "date": "2026-12-28",
+      "run": "52352031154"
+    },
     {
       "video": "episodes/20261227-52123907775.mp4",
       "title": "Kayıp Zaman Kapsülü",
@@ -176,12 +182,6 @@
       "title": "Minik Robotların Dansı",
       "date": "2026-11-18",
       "run": "44347738829"
-    },
-    {
-      "video": "episodes/20261117-44131139229.mp4",
-      "title": "Uçan Parkın Sırrı",
-      "date": "2026-11-17",
-      "run": "44131139229"
     }
   ]
 }
