@@ -1,8 +1,14 @@
 {
-  "video": "episodes/20261229-52556440860.mp4",
-  "title": "Işıkşehir'in Renkli Sırrı",
-  "date": "2026-12-29",
+  "video": "episodes/20261230-52778329072.mp4",
+  "title": "Uçan Oyuncaklar İsyanı",
+  "date": "2026-12-30",
   "episodes": [
+    {
+      "video": "episodes/20261230-52778329072.mp4",
+      "title": "Uçan Oyuncaklar İsyanı",
+      "date": "2026-12-30",
+      "run": "52778329072"
+    },
     {
       "video": "episodes/20261229-52556440860.mp4",
       "title": "Işıkşehir'in Renkli Sırrı",
@@ -176,12 +182,6 @@
       "title": "Işıkşehir'in Kayıp Zaman Kapsülü",
       "date": "2026-11-22",
       "run": "45038033341"
-    },
-    {
-      "video": "episodes/20261120-44770894143.mp4",
-      "title": "Işıkşehir'in Uçan Tren Sürprizi",
-      "date": "2026-11-20",
-      "run": "44770894143"
     }
   ]
 }
