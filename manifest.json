@@ -1,8 +1,14 @@
 {
-  "video": "episodes/20261230-52778329072.mp4",
-  "title": "Uçan Oyuncaklar İsyanı",
-  "date": "2026-12-30",
+  "video": "episodes/20261231-52989481929.mp4",
+  "title": "Işıkşehir'in İkinci Ayı",
+  "date": "2026-12-31",
   "episodes": [
+    {
+      "video": "episodes/20261231-52989481929.mp4",
+      "title": "Işıkşehir'in İkinci Ayı",
+      "date": "2026-12-31",
+      "run": "52989481929"
+    },
     {
       "video": "episodes/20261230-52778329072.mp4",
       "title": "Uçan Oyuncaklar İsyanı",
@@ -176,12 +182,6 @@
       "title": "Kıvılcım Takımı: Renkli Bulutun Sırrı",
       "date": "2026-11-24",
       "run": "45464655838"
-    },
-    {
-      "video": "episodes/20261122-45038033341.mp4",
-      "title": "Işıkşehir'in Kayıp Zaman Kapsülü",
-      "date": "2026-11-22",
-      "run": "45038033341"
     }
   ]
 }
