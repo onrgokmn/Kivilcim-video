@@ -1,8 +1,14 @@
 {
-  "video": "episodes/20261231-52989481929.mp4",
-  "title": "Işıkşehir'in İkinci Ayı",
-  "date": "2026-12-31",
+  "video": "episodes/20270101-53161573870.mp4",
+  "title": "Uçan Trenin Sırrı",
+  "date": "2027-01-01",
   "episodes": [
+    {
+      "video": "episodes/20270101-53161573870.mp4",
+      "title": "Uçan Trenin Sırrı",
+      "date": "2027-01-01",
+      "run": "53161573870"
+    },
     {
       "video": "episodes/20261231-52989481929.mp4",
       "title": "Işıkşehir'in İkinci Ayı",
@@ -176,12 +182,6 @@
       "title": "Işıkşehir'in Minik İsyanı",
       "date": "2026-11-25",
       "run": "45670449479"
-    },
-    {
-      "video": "episodes/20261124-45464655838.mp4",
-      "title": "Kıvılcım Takımı: Renkli Bulutun Sırrı",
-      "date": "2026-11-24",
-      "run": "45464655838"
     }
   ]
 }
